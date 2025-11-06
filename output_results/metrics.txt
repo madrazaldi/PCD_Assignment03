@@ -1,0 +1,10 @@
+Otsu threshold: 101
+Chosen polarity: bright>thr
+Foreground ratios  bright>thr=49.2%   dark<thr=50.3%
+
+name                              sum       fg%     comps     perim
+Segmented (raw)               1935120    49.213      3100    188732
+After Opening                 1860919    47.326       838    153484
+After Closing                 1893324    48.150       803    123694
+XOR Seg vs Open                 74201     1.887     13334     65986
+XOR Open vs Close               51987     1.322      9627     47532
